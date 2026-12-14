@@ -249,11 +249,11 @@ Slicerهای تاریخ، ایالت و کانال جذب بین دو صفحه �
 
 ### نمای کلی مدیریتی
 
-![نمای کلی مدیریتی](<Executive Overview.fa.png>)
+![نمای کلی مدیریتی](images/Executive%20Overview.fa.png)
 
 ### عملکرد محصول و دسته‌بندی
 
-![عملکرد محصول و دسته‌بندی](<Product & Category Performance.fa.png>)
+![عملکرد محصول و دسته‌بندی](images/Product%20%26%20Category%20Performance.fa.png)
 
 ## محدودیت‌ها
 

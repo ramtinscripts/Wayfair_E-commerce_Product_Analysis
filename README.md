@@ -249,11 +249,11 @@ that 1.27% of item prices were imputed.
 
 ### Executive Overview
 
-![Executive Overview](<Executive Overview.png>)
+![Executive Overview](images/Executive%20Overview.png)
 
 ### Product & Category Performance
 
-![Product and Category Performance](<Product & Category Performance.png>)
+![Product and Category Performance](images/Product%20%26%20Category%20Performance.png)
 
 ## Limitations
 
