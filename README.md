@@ -245,6 +245,16 @@ full price-imputation audit on the business dashboard. Those belong in the SQL
 validation scripts. If desired, include only a small data-quality note stating
 that 1.27% of item prices were imputed.
 
+## Dashboard Preview
+
+### Executive Overview
+
+![Executive Overview](<Executive Overview.png>)
+
+### Product & Category Performance
+
+![Product and Category Performance](<Product & Category Performance.png>)
+
 ## Limitations
 
 - No delivery, SLA, courier, route, distance, first-mile, or last-mile data
