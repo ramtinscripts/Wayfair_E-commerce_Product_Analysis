@@ -2,7 +2,7 @@
 
 **Language:** English | [فارسی](README.fa.md)
 
-SQL Server 2022 and Power BI portfolio project focused on product performance,
+SQL Server and Power BI portfolio project focused on product performance,
 revenue, estimated profitability, customer behavior, acquisition channels,
 returns, cancellations, discounts, shipping groups, payment methods, and
 monthly trends.
