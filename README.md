@@ -109,9 +109,7 @@ Shipping fee is not treated as product revenue or shipping cost.
 
 ## Project Files
 
-Run the scripts from `01` through `07` in order. There is no database-creation or
-CSV-import SQL file because the CSV files are imported with SSMS **Import Flat
-File** before the analysis begins.
+Create a new database in SQL Server and import the CSV files into it using SSMS **Import Flat File**. Once all tables have been imported, run the following scripts in order from `01` through `07`.
 
 1. `01_data_quality_and_cleaning.sql`
 2. `02_exploration_and_kpis.sql`
@@ -159,16 +157,12 @@ SQL, physical staging layers, and unnecessary database-engineering code.
 ### Model Setup
 
 1. Run scripts `01` through `07` in SQL Server.
-2. In Power BI Desktop, choose **Get Data → SQL Server** and select **Import**
-   mode.
-3. Import `dbo.vw_powerbi_orders` and `dbo.vw_powerbi_order_items`.
-4. Create a one-to-many relationship from
-   `vw_powerbi_orders[order_id]` to `vw_powerbi_order_items[order_id]`.
-5. Keep the relationship single-directional, filtering from orders to items.
-6. Use `order_date`, `state`, and `acquisition_channel` from the order view as
-   shared slicers on both pages. Keep `payment_method` on the executive page,
-   and use product and category fields from the item view only on the product
-   page.
+2. Open Power BI Desktop and select **Get Data → SQL Server**.
+3. Enter the SQL Server instance name and the database name, then select **Import** mode.
+4. In the Navigator window, select `dbo.vw_powerbi_orders` and `dbo.vw_powerbi_order_items`, then click **Load**.
+5. In Model View, create a one-to-many relationship from `vw_powerbi_orders[order_id]` to `vw_powerbi_order_items[order_id]`.
+6. Set the cross-filter direction to **Single**, filtering from orders to items.
+7. Use `order_date`, `state`, and `acquisition_channel` from the order view as shared slicers on both pages. Keep `payment_method` on the executive page, and use product and category fields from the item view only on the product page.
 
 These two views are the only Power BI data sources used in this project. Do not
 import the raw tables, cleaning views, analysis queries, or validation results.
@@ -246,6 +240,8 @@ validation scripts. If desired, include only a small data-quality note stating
 that 1.27% of item prices were imputed.
 
 ## Dashboard Preview
+
+The Power BI dashboard presents selected analyses and key performance indicators. Additional analyses and detailed queries are available in the SQL scripts.
 
 ### Executive Overview
 
