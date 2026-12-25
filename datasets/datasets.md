@@ -13,11 +13,11 @@ Required tables:
 
 ## Import with SQL Server Management Studio
 
-1. Create or select the project database.
+1. Create a new project database.
 2. Right-click the database in SSMS.
 3. Choose **Tasks → Import Flat File**.
-4. Import each CSV with the table names shown above.
-5. Confirm that `order_items.unit_price` allows `NULL`.
+4. Import each CSV using the corresponding table name shown above.
+5. In the **Modify Columns** step, enable **Allow Nulls** for all columns in each of the four tables.
 6. Select the same database from the SSMS database dropdown.
 7. Run the SQL scripts from `01` through `07` in order.
 
